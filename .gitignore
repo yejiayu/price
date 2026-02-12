@@ -1,0 +1,16 @@
+# SwiftPM
+.build/
+.swiftpm/
+dist/
+
+# Xcode
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcuserstate
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
